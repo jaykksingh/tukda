@@ -97,6 +97,8 @@ crates/tk-server   the `tukda` command: local HTTP server and puzzle check
 web/               browser client: plain HTML, CSS and JavaScript modules
 puzzles/           sample puzzle files
 tools/ui-check.mjs real-pointer UI check in headless Chrome
+testdata/          published polyomino and pentomino counts (with sources)
+                   that the planned engine must match
 docs/              design, file format, roadmap, screenshots
 ```
 

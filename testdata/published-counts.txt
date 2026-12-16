@@ -1,0 +1,59 @@
+Tukda - published counts used as checks
+These are published facts, copied here as numbers only, so the engine can be checked on an offline
+desktop. Nothing in this repository computes them yet; the puzzle engine (docs/ROADMAP.md) must match them.
+Each line: name, size or board, value, source.
+
+# Fixed polyominoes, n = 1..16 (OEIS A001168, https://oeis.org/A001168)
+A001168 1 1
+A001168 2 2
+A001168 3 6
+A001168 4 19
+A001168 5 63
+A001168 6 216
+A001168 7 760
+A001168 8 2725
+A001168 9 9910
+A001168 10 36446
+A001168 11 135268
+A001168 12 505861
+A001168 13 1903890
+A001168 14 7204874
+A001168 15 27394666
+A001168 16 104592937
+
+# Free polyominoes, n = 1..12 (OEIS A000105, https://oeis.org/A000105)
+A000105 1 1
+A000105 2 1
+A000105 3 2
+A000105 4 5
+A000105 5 12
+A000105 6 35
+A000105 7 108
+A000105 8 369
+A000105 9 1285
+A000105 10 4655
+A000105 11 17073
+A000105 12 63600
+
+# One-sided polyominoes, n = 1..12 (OEIS A000988, https://oeis.org/A000988)
+A000988 1 1
+A000988 2 1
+A000988 3 2
+A000988 4 7
+A000988 5 18
+A000988 6 60
+A000988 7 196
+A000988 8 704
+A000988 9 2500
+A000988 10 9189
+A000988 11 33896
+A000988 12 126759
+
+# Tilings by the 12 free pentominoes, each used once, counted up to the board's
+# own rotations and reflections (C. B. and J. Haselgrove, 1960; D. E. Knuth,
+# "Dancing Links", 2000). Total including symmetric copies in brackets.
+PENTOMINO 6x10 2339 [9356]
+PENTOMINO 5x12 1010 [4040]
+PENTOMINO 4x15 368 [1472]
+PENTOMINO 3x20 2 [8]
+PENTOMINO 8x8-minus-centre-2x2 65 [520]  (Dana Scott, 1958)

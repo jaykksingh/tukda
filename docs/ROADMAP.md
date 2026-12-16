@@ -43,5 +43,5 @@ game screens are not changed in this phase.
   solution, and a difficulty score from the search that rises with the level.
 - **Parallel search:** identical results with 1, 2 and 4 threads.
 
-Everything runs offline. The published counts come from one small uploaded
-text file with their sources.
+Everything runs offline. The published counts are already in the repository,
+with their sources: [testdata/published-counts.txt](../testdata/published-counts.txt).

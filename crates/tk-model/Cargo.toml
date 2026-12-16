@@ -1,0 +1,9 @@
+[package]
+name = "tk-model"
+description = "Pieces, boards and puzzle files for Tukda"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true

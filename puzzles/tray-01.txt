@@ -1,0 +1,13 @@
+# Tukda sample puzzle. Format: docs/FORMAT.md
+id = tray-01
+mode = tray
+level = 1
+title = Little square
+title_hi = छोटा चौकोर
+
+solution
+AABB
+ACDB
+ACDB
+CCDD
+end

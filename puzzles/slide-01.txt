@@ -1,0 +1,17 @@
+# Tukda sample puzzle. Format: docs/FORMAT.md
+id = slide-01
+mode = slide
+level = 1
+title = First push
+title_hi = पहला धक्का
+par = 1
+
+solution
+AABB
+CCCC
+end
+
+start
+-AA-
+CCCC
+end

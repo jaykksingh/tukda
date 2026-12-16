@@ -1,0 +1,16 @@
+# Tukda sample puzzle. Format: docs/FORMAT.md
+id = pic-05
+mode = picture
+level = 5
+title = Tree
+title_hi = पेड़
+
+solution
+...AA...
+..BACC..
+.DBECCF.
+DDEEGFFF
+...EG...
+...GG...
+..HHHH..
+end

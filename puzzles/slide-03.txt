@@ -1,0 +1,23 @@
+# Tukda sample puzzle. Format: docs/FORMAT.md
+id = slide-03
+mode = slide
+level = 3
+title = Two to fit
+title_hi = दो को फ़िट करो
+par = 2
+
+solution
+AAAABB
+CCDDBB
+CEEDDF
+CGEEFF
+GGGHHF
+end
+
+start
+CCAAAA
+C-DD--
+CEEDDF
+-GEEFF
+GGG--F
+end

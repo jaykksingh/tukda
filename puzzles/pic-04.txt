@@ -1,0 +1,14 @@
+# Tukda sample puzzle. Format: docs/FORMAT.md
+id = pic-04
+mode = picture
+level = 4
+title = Fish
+title_hi = मछली
+
+solution
+..ABB...
+.CAADE.F
+CCGADEFF
+.CGHHE.F
+..GHH...
+end

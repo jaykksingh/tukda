@@ -1,0 +1,16 @@
+# Tukda sample puzzle. Format: docs/FORMAT.md
+id = pic-03
+mode = picture
+level = 3
+title = Rocket
+title_hi = रॉकेट
+
+solution
+..AA..
+.BBAA.
+.CBBD.
+.CDDD.
+.EEEE.
+FFFGHH
+F.GG.H
+end

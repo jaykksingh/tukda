@@ -1,0 +1,13 @@
+# Tukda sample puzzle. Format: docs/FORMAT.md
+id = tray-02
+mode = tray
+level = 2
+title = Five friends
+title_hi = पाँच दोस्त
+
+solution
+AAAAB
+CCDDB
+CEEDB
+CCEFF
+end

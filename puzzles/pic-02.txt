@@ -1,0 +1,16 @@
+# Tukda sample puzzle. Format: docs/FORMAT.md
+id = pic-02
+mode = picture
+level = 3
+title = Boat
+title_hi = नाव
+
+solution
+....A...
+...BA...
+..CBA...
+.DCBE...
+DDCBEEFF
+.DGGHFF.
+..GGHH..
+end

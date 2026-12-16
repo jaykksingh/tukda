@@ -1,0 +1,21 @@
+# Tukda sample puzzle. Format: docs/FORMAT.md
+id = slide-02
+mode = slide
+level = 2
+title = Make a gap
+title_hi = जगह बनाओ
+par = 1
+
+solution
+AABB
+AABB
+CCDD
+CCDD
+end
+
+start
+AABB
+AABB
+-CC-
+-CC-
+end

@@ -1,0 +1,14 @@
+# Tukda sample puzzle. Format: docs/FORMAT.md
+id = tray-03
+mode = tray
+level = 4
+title = Big tray
+title_hi = बड़ी ट्रे
+
+solution
+AAAABB
+CCDDBB
+CEEDDF
+CGEEFF
+GGGHHF
+end

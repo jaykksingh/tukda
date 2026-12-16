@@ -1,0 +1,15 @@
+# Tukda sample puzzle. Format: docs/FORMAT.md
+id = pic-01
+mode = picture
+level = 1
+title = House
+title_hi = घर
+
+solution
+..AB..
+.AABB.
+CCCDDD
+EFFGGH
+EF..GH
+EF..GH
+end

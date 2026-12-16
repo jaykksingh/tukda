@@ -1,0 +1,21 @@
+# Tukda sample puzzle. Format: docs/FORMAT.md
+id = slide-04
+mode = slide
+level = 5
+title = Busy tray
+title_hi = भरी ट्रे
+par = 5
+
+solution
+AAAAB
+CCDDB
+CEEDB
+CCEFF
+end
+
+start
+-AAAA
+-DD-B
+EED-B
+-EFFB
+end
